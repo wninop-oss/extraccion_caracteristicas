@@ -1,0 +1,5 @@
+outs:
+- md5: 0adc58d1f57064081ada3ceec51a6db5
+  size: 1581056
+  hash: md5
+  path: twitter_financial.npy
