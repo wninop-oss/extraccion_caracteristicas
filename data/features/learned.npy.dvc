@@ -1,0 +1,5 @@
+outs:
+- md5: f2d978bff8ad268ecb69886066c74303
+  size: 102528
+  hash: md5
+  path: learned.npy
