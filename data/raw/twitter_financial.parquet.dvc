@@ -1,0 +1,5 @@
+outs:
+- md5: 6ec81fa6f91cfa7fc402960cd2051205
+  size: 363520
+  hash: md5
+  path: twitter_financial.parquet
