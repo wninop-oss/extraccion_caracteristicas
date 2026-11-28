@@ -1,0 +1,5 @@
+outs:
+- md5: aa25100c3ef4d31af739170105cdc34e
+  size: 230528
+  hash: md5
+  path: olivetti.npy
